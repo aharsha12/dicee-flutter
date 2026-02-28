@@ -1,31 +1,38 @@
-![App Brewery Banner](https://github.com/londonappbrewery/Images/blob/master/AppBreweryBanner.png)
+# Dicee (Flutter)
 
+Simple dice-rolling demo app built with Flutter — a small learning project.
 
-# Dicee 🎲
+**Status:** Ready to run locally
 
-## Our Goal
+**Preview:** The app displays two dice and lets you roll them by tapping the button.
 
-The objective of this tutorial is to introduce you to the core programming concepts that will form the foundation of most of the apps you’ll build in the future. This app will teach you how to make apps with functionality using setState() inside Stateful Flutter widgets.
+## Quick start
 
+- Install Flutter: https://flutter.dev/docs/get-started/install
+- Get packages:
 
-## What you will create
+```bash
+flutter pub get
+```
 
-We’re going to make a Las Vegas dice app. You can make the die roll at the press of a button. With this app in your pocket, you’ll be able to settle any score on the go!
+- Run on a connected device or simulator:
 
-![Finished App](https://github.com/londonappbrewery/Images/blob/master/dicee-demo.gif)
+```bash
+flutter run
+```
 
-## What you will learn
+## Project structure
 
-- How to use Flutter stateless widgets to design the user interface.
-- How to use Flutter stateful widgets to update the user interface.
-- How to change the properties of various widgets.
-- How to use onPressed listeners to detect when buttons are pressed.
-- How to use setState to mark the widget tree as dirty and requiring update on the next render.
-- How to use Expanded to make widgets adapt to screen dimensions.
-- Understand and use string interpolation.
-- Learn about basic dart programming concepts such as data types and functions.
-- Code and use gesture controls.
+- `lib/main.dart`: App entrypoint and UI
+- `images/`: Dice images and assets
 
->This is a companion project to The App Brewery's Complete Flutter Development Bootcamp, check out the full course at [www.appbrewery.co](https://www.appbrewery.co/)
+## Notes
 
-![End Banner](https://github.com/londonappbrewery/Images/blob/master/readme-end-banner.png)
+- This is an instructional app; feel free to modify and experiment with widgets and state management.
+
+## License
+
+Use freely for learning and demos.
+
+---
+Updated on 2026-02-28 by project maintainer.
